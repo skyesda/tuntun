@@ -1,0 +1,11 @@
+node_modules/
+.env*
+!.env.example
+dist/
+output/
+.playwright-cli/
+*.log
+*.zip
+*.sqlite
+*.sqlite-*
+*.db

@@ -1,0 +1,778 @@
+@media (max-width: 1150px) {
+  .wrap {
+    width: 94%;
+  }
+  .tools {
+    gap: 13px;
+  }
+  nav {
+    gap: 26px;
+  }
+  nav button {
+    font-size: 15px;
+    gap: 6px;
+  }
+  .heroImage {
+    background-size: 62% 100%;
+  }
+  .heroText {
+    width: 60%;
+    padding-left: 3.1%;
+  }
+  .composer .primary {
+    padding: 0 17px;
+  }
+  .composer input {
+    font-size: 14px;
+  }
+  .columns {
+    gap: 19px;
+  }
+  .listPanel {
+    padding: 0 21px;
+  }
+  .nearby,
+  .padded {
+    padding: 22px 20px;
+  }
+  .nearby {
+    padding-bottom: 0;
+  }
+  .tabs button {
+    padding: 7px 11px;
+  }
+  .panelHead {
+    gap: 14px;
+  }
+  .listing {
+    gap: 14px;
+  }
+  .food {
+    width: 82px;
+    height: 82px;
+  }
+  .route {
+    font-size: 13px;
+    gap: 8px;
+  }
+  .route > span {
+    gap: 4px;
+  }
+  .network {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 980px) {
+  .account strong,
+  .account svg,
+  nav:not(.bottom) svg {
+    display: none;
+  }
+  .brand {
+    font-size: 20px;
+    gap: 4px;
+  }
+  .brand img {
+    width: 40px;
+  }
+  .tools {
+    gap: 8px;
+  }
+  .heroText {
+    width: 63%;
+    padding-top: 27px;
+    padding-bottom: 25px;
+  }
+  .heroImage {
+    background-position: right top;
+    background-size: 65% 100%;
+    right: -5%;
+    mask-image: linear-gradient(to right, transparent 47%, black 67%);
+  }
+  .hero p {
+    margin: 7px 0 17px;
+    font-size: 14px;
+  }
+  .composer {
+    padding: 6px 6px 6px 13px;
+    gap: 8px;
+  }
+  .composer .primary {
+    padding: 0 13px;
+    font-size: 14px;
+    min-height: 43px;
+  }
+  .quick {
+    gap: 7px;
+  }
+  .quick button {
+    padding: 6px 9px;
+  }
+  .columns {
+    grid-template-columns: minmax(0, 1fr) 260px;
+    gap: 15px;
+  }
+  .detail {
+    grid-template-columns: minmax(0, 1fr) 285px;
+  }
+  .panelHead {
+    flex-wrap: wrap;
+    gap: 9px;
+  }
+  .tabs {
+    gap: 1px;
+  }
+  .tabs button {
+    padding: 6px 10px;
+  }
+  .sort span,
+  .route i {
+    display: none;
+  }
+  .listingText {
+    gap: 7px;
+  }
+  .listing {
+    gap: 12px;
+    padding: 19px 0;
+  }
+  .route {
+    align-items: start;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .listingEnd {
+    gap: 20px;
+  }
+  .small {
+    padding: 0 11px;
+    gap: 1px;
+    font-size: 13px;
+  }
+  .peer {
+    gap: 10px;
+  }
+  .nearby,
+  .padded {
+    padding: 19px 16px;
+  }
+  .nearby {
+    padding-bottom: 0;
+  }
+  .nearby .tag {
+    font-size: 11px;
+    padding: 4px 7px;
+  }
+  .titleLine strong {
+    font-size: 16px;
+  }
+  .by {
+    font-size: 12px;
+    gap: 5px;
+  }
+  h2 {
+    font-size: 18px;
+    gap: 7px;
+  }
+  .network {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .candidate {
+    padding: 12px;
+    gap: 9px;
+  }
+  .summary .food {
+    width: 49px;
+    height: 49px;
+  }
+}
+@media (max-width: 800px) {
+  body {
+    padding-bottom: calc(67px + env(safe-area-inset-bottom));
+  }
+  html {
+    scrollbar-gutter: auto;
+  }
+  .wrap {
+    width: calc(100% - 32px);
+  }
+  .top {
+    height: 62px;
+  }
+  main.wrap {
+    margin-top: 16px;
+  }
+  .top nav {
+    display: none;
+  }
+  .bottom {
+    display: flex;
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 5;
+    background: white;
+    border-top: 1px solid #e5ecf6;
+    justify-content: space-around;
+    gap: 0;
+    padding: 6px 0 calc(6px + env(safe-area-inset-bottom));
+    box-shadow: 0 -4px 18px #274f7510;
+  }
+  .bottom button {
+    flex-direction: column;
+    font-size: 12px;
+    gap: 4px;
+    flex: 1;
+    min-height: 51px;
+  }
+  .bottom svg {
+    width: 21px;
+    height: 21px;
+  }
+  .bottom .selected:after {
+    display: none;
+  }
+  .columns,
+  .detail {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 15px;
+    margin-top: 16px;
+  }
+  .stack {
+    gap: 15px;
+  }
+  .sort span {
+    display: inline;
+  }
+  .route {
+    flex-direction: row;
+    gap: 8px;
+  }
+  .listingText {
+    gap: 10px;
+  }
+  .heroImage {
+    background-size: 65% 100%;
+    background-position: right 0;
+    right: -7%;
+  }
+  .quick {
+    margin-top: 12px;
+  }
+  .hero {
+    border-radius: 19px;
+  }
+  .heroText {
+    padding-top: 21px;
+    padding-bottom: 21px;
+    width: 66%;
+  }
+  .hero h1 {
+    font-size: 25px;
+  }
+  .quick button {
+    font-size: 12px;
+  }
+  .panel {
+    border-radius: 17px;
+  }
+  .panelHead {
+    min-height: 66px;
+  }
+  .summary .food {
+    width: 65px;
+    height: 65px;
+  }
+  .detail > .stack:first-child {
+    display: contents;
+  }
+  .detail > .stack:last-child {
+    grid-row: 2;
+  }
+  .detail > .stack:last-child .fine {
+    display: none;
+  }
+  .detail > .stack:last-child .padded {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .detail > .stack:last-child h2,
+  .detail > .stack:last-child .summary,
+  .detail > .stack:last-child .block {
+    grid-column: 1/-1;
+  }
+  .detail > .stack:last-child .personLine,
+  .detail > .stack:last-child button {
+    margin-top: 3px;
+  }
+  .summary {
+    margin: 2px 0 0;
+  }
+  dl {
+    margin-top: 10px;
+    padding: 10px 0;
+    gap: 6px;
+  }
+  .pageHead {
+    margin: 22px 0;
+  }
+  h1 {
+    font-size: 24px;
+  }
+  .progress {
+    padding: 17px;
+  }
+  .progress li {
+    font-size: 13px;
+  }
+  .docRow {
+    display: block;
+    padding-top: 12px;
+  }
+  .docRow p {
+    font-size: 14px;
+  }
+  .tags a {
+    font-size: 13px;
+    min-height: 40px;
+    padding: 0 12px;
+  }
+}
+@media (max-width: 650px) {
+  .heroText {
+    width: 100%;
+    padding: 24px 18px 17px;
+  }
+  .heroImage {
+    right: -3%;
+    height: 143px;
+    background-size: auto 100%;
+    mask-image:
+      linear-gradient(to bottom, black 0, black 74%, transparent 100%),
+      linear-gradient(to right, transparent 32%, black 65%);
+    mask-composite: intersect;
+  }
+  .hero h1 {
+    font-size: 24px;
+    line-height: 1.35;
+    letter-spacing: -0.6px;
+  }
+  .hero h1 span {
+    display: block;
+  }
+  .hero p {
+    font-size: 13px;
+    margin: 6px 0 17px;
+    letter-spacing: 0;
+  }
+  .quick {
+    margin-top: 14px;
+    gap: 6px;
+    font-size: 12px;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+  .quick button {
+    gap: 3px;
+    padding: 6px 9px;
+  }
+  .quick button span {
+    font-size: 14px;
+  }
+  .watermark {
+    font-size: 9px;
+    bottom: auto;
+    top: 5px;
+    right: 9px;
+    color: #447089;
+  }
+  .composer {
+    border-radius: 14px;
+    gap: 6px;
+  }
+  .composer .primary {
+    font-size: 14px;
+    min-height: 41px;
+    padding: 0 12px;
+    border-radius: 10px;
+    gap: 6px;
+  }
+  .composer .primary svg {
+    width: 16px;
+  }
+  .composer input {
+    height: 40px;
+    font-size: 15px;
+    text-overflow: ellipsis;
+  }
+  .composer > svg {
+    width: 17px;
+  }
+  .listPanel {
+    padding: 0 16px;
+  }
+  .panelHead {
+    padding: 16px 0 11px;
+    gap: 12px;
+  }
+  .panelHead .tabs {
+    order: 3;
+    width: 100%;
+    gap: 4px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .tabs button {
+    padding: 7px 14px;
+  }
+  .panelHead h2 {
+    flex: 1;
+  }
+  .sort {
+    font-size: 12px;
+  }
+  .food {
+    width: 74px;
+    height: 74px;
+    border-radius: 14px;
+  }
+  .listing {
+    gap: 12px;
+    align-items: flex-start;
+    padding: 17px 0;
+  }
+  .listing .food {
+    margin-top: 2px;
+  }
+  .listingText {
+    gap: 7px;
+  }
+  .titleLine {
+    padding-right: 77px;
+    flex-wrap: wrap;
+    gap: 4px;
+    min-height: 22px;
+  }
+  .listingEnd {
+    position: absolute;
+    right: 0;
+    top: 17px;
+    bottom: 17px;
+    justify-content: space-between;
+    pointer-events: none;
+  }
+  .listingEnd .coin {
+    padding: 0;
+    font-size: 12px;
+    gap: 3px;
+  }
+  .listingEnd .coin b {
+    font-size: 17px;
+  }
+  .listingEnd .coin i {
+    font-size: 10px;
+    width: 16px;
+    height: 16px;
+  }
+  .listingEnd .soft {
+    min-height: 30px;
+    padding: 0 11px;
+    font-size: 12px;
+    border-radius: 9px;
+  }
+  .listingEnd .soft svg {
+    display: none;
+  }
+  .route {
+    flex-direction: column;
+    font-size: 12px;
+    gap: 5px;
+  }
+  .route span:nth-of-type(2),
+  .listing .by {
+    padding-right: 75px;
+  }
+  .route svg {
+    width: 14px;
+    height: 14px;
+  }
+  .by {
+    font-size: 11px;
+    gap: 4px;
+  }
+  .listing .by {
+    flex-wrap: wrap;
+    margin-top: 2px;
+  }
+  .listing .by .avatar {
+    display: none;
+  }
+  .menuRow .by {
+    font-size: 13px;
+  }
+  .network {
+    grid-template-columns: 1fr;
+  }
+  .peer .by {
+    font-size: 13px;
+  }
+  .money {
+    padding: 7px 9px;
+  }
+  .tools {
+    gap: 6px;
+  }
+  .tools .avatar {
+    width: 33px !important;
+    height: 33px !important;
+  }
+  .money .coin {
+    font-size: 12px;
+    gap: 4px;
+  }
+  .money .coin b {
+    font-size: 14px;
+  }
+  .money .coin i {
+    width: 17px;
+    height: 17px;
+  }
+  .ruleLink {
+    padding: 17px;
+  }
+  .resume {
+    font-size: 13px;
+    gap: 4px;
+    padding: 13px 10px;
+  }
+  .resume span {
+    font-size: 0;
+  }
+  .crumb {
+    margin: 18px 0;
+  }
+  .progress {
+    padding: 15px 10px;
+  }
+  .progress .between {
+    padding: 0 6px;
+  }
+  .progress li {
+    font-size: 12px;
+  }
+  .detail .personLine {
+    font-size: 12px;
+    gap: 5px;
+  }
+  .detail .personLine .avatar {
+    width: 26px !important;
+    height: 26px !important;
+  }
+  .detail .personLine span:last-child {
+    margin-left: 0;
+  }
+  .intro {
+    font-size: 14px;
+  }
+  .actions {
+    gap: 8px;
+  }
+  .primary,
+  .ghost {
+    padding: 0 13px;
+    font-size: 14px;
+  }
+  .candidate {
+    padding: 11px 9px;
+  }
+  .candidate p {
+    font-size: 11px;
+  }
+  .candidate .soft {
+    min-height: 32px;
+    padding: 0 6px;
+    font-size: 12px;
+  }
+  .candidate strong {
+    font-size: 14px;
+  }
+  .agreement {
+    font-size: 14px;
+    padding: 12px;
+  }
+  .event {
+    gap: 8px;
+  }
+  .event .by {
+    font-size: 12px;
+  }
+  .sheet {
+    padding: 19px 17px;
+  }
+  dialog,
+  dialog.wide {
+    max-width: 100%;
+    max-height: 94dvh;
+    margin: auto 0 0;
+    border-radius: 21px 21px 0 0;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .fields {
+    gap: 13px 9px;
+    grid-template-columns: 1.28fr 1fr;
+  }
+  .fields input,
+  .fields select {
+    font-size: 15px;
+    padding: 0 7px;
+  }
+  .timeField select {
+    flex-basis: 64px;
+    padding: 0 2px;
+  }
+  .timeField input {
+    padding: 0 2px;
+  }
+  .sheetTitle {
+    margin-bottom: 12px;
+  }
+  .info {
+    padding: 13px;
+    gap: 11px;
+  }
+  .info b {
+    font-size: 14px;
+  }
+  .info small {
+    font-size: 11px;
+  }
+  .pageHead h1 {
+    font-size: 22px;
+  }
+  footer.wrap {
+    font-size: 11px;
+  }
+}
+@media (max-width: 410px) {
+  .wrap {
+    width: calc(100% - 24px);
+  }
+  .brand {
+    font-size: 18px;
+  }
+  .brand img {
+    width: 35px;
+  }
+  .heroText {
+    padding: 21px 13px 15px;
+  }
+  .heroImage {
+    right: -10%;
+    height: 123px;
+  }
+  .hero p {
+    font-size: 12px;
+    margin: 5px 0 14px;
+  }
+  .quick {
+    gap: 5px;
+  }
+  .quick button {
+    padding: 6px;
+  }
+  .quick > span {
+    display: none;
+  }
+  .hero h1 {
+    font-size: 22px;
+  }
+  .tabs button {
+    padding: 6px 11px;
+    font-size: 13px;
+  }
+  .listPanel {
+    padding: 0 13px;
+  }
+  .listing {
+    gap: 9px;
+  }
+  .listing .food {
+    width: 63px;
+    height: 63px;
+    border-radius: 11px;
+  }
+  .listing .by {
+    font-size: 10px;
+  }
+  .listing .titleLine {
+    font-size: 15px;
+  }
+  .by {
+    gap: 2px;
+  }
+  .actions .primary,
+  .actions .ghost {
+    font-size: 13px;
+    padding: 0 11px;
+  }
+  .fields .timeField {
+    gap: 2px;
+  }
+  .fields .timeField input {
+    font-size: 13px;
+  }
+}
+@media (max-width: 370px) {
+  .listing .food {
+    width: 52px;
+    height: 52px;
+  }
+  .heroImage {
+    right: -13%;
+    height: 110px;
+  }
+  .hero h1 {
+    font-size: 20px;
+  }
+  .composer > svg {
+    display: none;
+  }
+  .quick {
+    gap: 3px;
+  }
+  .quick button {
+    font-size: 11px;
+  }
+  .listing .by {
+    flex-wrap: wrap;
+  }
+  .route span:nth-of-type(2),
+  .listing .by {
+    padding-right: 64px;
+  }
+  .listingEnd .soft {
+    font-size: 11px;
+    padding: 0 8px;
+  }
+  .coin {
+    gap: 3px;
+  }
+  .fields {
+    grid-template-columns: 1fr;
+  }
+  .fields .timeField input {
+    font-size: 15px;
+  }
+  .candidate .avatar {
+    display: none;
+  }
+  .progress li {
+    font-size: 11px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<link rel="icon" href="../public/logo.svg">
+<title>豚豚互助 · 11 号订单演示说明</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+body{font:15px/1.72 'Microsoft YaHei',sans-serif;color:#314966;margin:0 auto;width:210mm;padding:13mm 14mm 10mm}
+header,footer{display:flex;align-items:center;justify-content:space-between;color:#617591;font-size:13px}
+header strong{display:flex;align-items:center;gap:8px;color:#142e57;font-size:19px}
+header img{width:36px}
+section{background:linear-gradient(90deg,#e2f4ff 0%,#e2f4ff 37%,transparent 70%),url('../public/campus.webp') right center/auto 100% no-repeat;border-radius:20px;padding:30px 24px;height:174px;margin:20px 0 24px;position:relative}
+section small{position:absolute;right:11px;bottom:4px;color:#456682;font-size:10px}
+h1,h2,h3,p{margin:0}
+h1{font-size:30px;color:#163566;letter-spacing:-.6px}
+h2{font-size:20px;color:#163566;margin:23px 0 8px}
+h3{font-size:16px;color:#1964cd;margin-bottom:3px}
+b{color:#162f56}
+section b{color:#1267ef;font-size:13px;letter-spacing:1px}
+section p{font-size:14px;max-width:365px}
+ol{list-style:none;padding:0;margin:4px 0 0}
+li{display:grid;grid-template-columns:72px 130px 1fr;gap:9px;padding:11px 0;border-bottom:1px solid #dfe9f5;line-height:1.62;font-size:14px}
+li strong{color:#1969e9}
+article{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:25px 0 20px}
+article div{background:#f2f7fd;border-radius:12px;padding:15px 17px;font-size:13px}
+footer{padding-top:11px;border-top:1px solid #dce7f5;font-size:12px}
+code{font:13px Consolas,monospace;color:#134a97}
+</style>
+<header><strong><img src="../public/logo.svg" alt="">豚豚互助</strong>SAIG 2026　/　T02 智能体 A2A 协同　/　订单 11</header>
+<section><b>武汉市青年卡 · 校园互助</b><h1>豚豚帮我找人带饭</h1><p>一句话发起带饭需求。豚豚先找顺路的同学，<br>双方主人分别确认见面和积分。</p><small>AI 生成</small></section>
+<h2>开场准备 · 三位参与者，各自登录</h2>
+<p>双击「三人现场演示.cmd」。三人分别在独立窗口注册或登录不同的虚构账号。甲选南苑3栋，乙选南苑2栋，丙选南苑5栋。三人都开启接单，丙打开「豚豚直播间」，核对至少三只在线。</p>
+<h2>五分钟现场演示</h2>
+<ol>
+<li><strong>0–1 分钟</strong><b>一句话发单</b><div>乙把接单门槛设为 4 分、850 米。甲点击「照烧鸡腿饭」和「找人带饭」，核对地点、时间、餐品和 5 积分，确认发布。</div></li>
+<li><strong>1–2 分钟</strong><b>分别答复</b><div>乙、丙收到同一单。丙先选「这次不方便」，转入直播间。乙把交接改到南苑3栋东侧、提前 5 分钟、6 积分，确认接单。</div></li>
+<li><strong>2–3 分钟</strong><b>核对新约定</b><div>乙询问餐具，甲回复带筷子。丙看不到私聊。甲核对新地点、时间和积分，点击「确认约定并预留积分」，查看可用余额。</div></li>
+<li><strong>3–4 分钟</strong><b>送达与收餐</b><div>乙查看路线，依次确认取餐、送达。甲核对餐品，在收餐弹窗确认转出 6 个虚拟积分。比赛只演示交接，不发生真实交易。</div></li>
+<li><strong>4–5 分钟</strong><b>双方互评</b><div>甲、乙各写一条评价，确认订单已完成。点积分核对支出和收入，刷新后确认记录保留。丙核对公开动态。</div></li>
+</ol>
+<article><div><h3>现场协作</h3>使用 Node.js 24 和 Chrome 或 Edge。三个窗口各自登录，不能代他人决定。无匹配时检查在线状态、空闲时间和活动范围，再重新匹配。</div>
+<div><h3>验收材料</h3>三屏实录由浏览器自动化操作三个独立测试账号。协议文档、校验规则和完整消息位于「协议」目录，供导师单独复核。</div></article>
+<footer>选手编号 __________　　提交时间 __________　　验收得分 / 导师签字 __________<span>豚豚互助　·　01 / 01</span></footer>
+</html>

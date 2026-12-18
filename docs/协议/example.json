@@ -1,0 +1,245 @@
+[
+  {
+    "version": "1.0",
+    "taskId": "TT-EEFB5E9E",
+    "seq": 1,
+    "at": "2026-12-18T03:51:54.351Z",
+    "from": 24,
+    "to": 24,
+    "type": "publish",
+    "ownerConfirmed": true,
+    "payload": {
+      "terms": {
+        "food": "一份照烧鸡腿饭",
+        "shop": "一食堂",
+        "place": "南苑3栋楼下",
+        "due": 1797568560000,
+        "points": 5,
+        "note": ""
+      }
+    },
+    "text": "已确认任务卡，帮我找人带一份照烧鸡腿饭吧！"
+  },
+  {
+    "version": "1.0",
+    "taskId": "TT-EEFB5E9E",
+    "seq": 2,
+    "at": "2026-12-18T03:51:54.351Z",
+    "from": 24,
+    "to": 25,
+    "type": "invite",
+    "ownerConfirmed": false,
+    "payload": {
+      "terms": {
+        "food": "一份照烧鸡腿饭",
+        "shop": "一食堂",
+        "place": "南苑3栋楼下",
+        "due": 1797568560000,
+        "points": 5,
+        "note": ""
+      }
+    },
+    "text": "问问星星2，这趟顺路吗？"
+  },
+  {
+    "version": "1.0",
+    "taskId": "TT-EEFB5E9E",
+    "seq": 3,
+    "at": "2026-12-18T03:51:54.351Z",
+    "from": 25,
+    "to": 24,
+    "type": "screen",
+    "ownerConfirmed": false,
+    "payload": {
+      "eligible": true,
+      "reason": ""
+    },
+    "text": "我从南苑2栋出发，全程约 353 米，预计 9 分钟。我去问问星友02！"
+  },
+  {
+    "version": "1.0",
+    "taskId": "TT-EEFB5E9E",
+    "seq": 4,
+    "at": "2026-12-18T03:51:54.351Z",
+    "from": 24,
+    "to": 26,
+    "type": "invite",
+    "ownerConfirmed": false,
+    "payload": {
+      "terms": {
+        "food": "一份照烧鸡腿饭",
+        "shop": "一食堂",
+        "place": "南苑3栋楼下",
+        "due": 1797568560000,
+        "points": 5,
+        "note": ""
+      }
+    },
+    "text": "问问星星3，这趟顺路吗？"
+  },
+  {
+    "version": "1.0",
+    "taskId": "TT-EEFB5E9E",
+    "seq": 5,
+    "at": "2026-12-18T03:51:54.351Z",
+    "from": 26,
+    "to": 24,
+    "type": "screen",
+    "ownerConfirmed": false,
+    "payload": {
+      "eligible": true,
+      "reason": ""
+    },
+    "text": "我从南苑5栋出发，全程约 385 米，预计 10 分钟。我去问问星友03！"
+  },
+  {
+    "version": "1.0",
+    "taskId": "TT-EEFB5E9E",
+    "seq": 6,
+    "at": "2026-12-18T03:52:28.421Z",
+    "from": 26,
+    "to": 24,
+    "type": "decline",
+    "ownerConfirmed": true,
+    "payload": {},
+    "text": "这次不方便，问问其他同学吧。"
+  },
+  {
+    "version": "1.0",
+    "taskId": "TT-EEFB5E9E",
+    "seq": 7,
+    "at": "2026-12-18T03:52:54.373Z",
+    "from": 25,
+    "to": 24,
+    "type": "offer",
+    "ownerConfirmed": true,
+    "payload": {
+      "terms": {
+        "food": "一份照烧鸡腿饭",
+        "shop": "一食堂",
+        "place": "南苑3栋东侧",
+        "due": 1797568260000,
+        "points": 6,
+        "note": ""
+      }
+    },
+    "text": "我可以带！12:31 前在南苑3栋东侧碰面，6 积分，可以吗？"
+  },
+  {
+    "version": "1.0",
+    "taskId": "TT-EEFB5E9E",
+    "seq": 8,
+    "at": "2026-12-18T03:53:11.360Z",
+    "from": 25,
+    "to": 24,
+    "type": "chat",
+    "ownerConfirmed": true,
+    "payload": {
+      "text": "我正好去一食堂，要帮你带餐具吗？"
+    },
+    "text": "我正好去一食堂，要帮你带餐具吗？"
+  },
+  {
+    "version": "1.0",
+    "taskId": "TT-EEFB5E9E",
+    "seq": 9,
+    "at": "2026-12-18T03:53:25.351Z",
+    "from": 24,
+    "to": 25,
+    "type": "chat",
+    "ownerConfirmed": true,
+    "payload": {
+      "text": "麻烦带双筷子，谢谢！"
+    },
+    "text": "麻烦带双筷子，谢谢！"
+  },
+  {
+    "version": "1.0",
+    "taskId": "TT-EEFB5E9E",
+    "seq": 10,
+    "at": "2026-12-18T03:53:49.401Z",
+    "from": 24,
+    "to": 25,
+    "type": "agree",
+    "ownerConfirmed": true,
+    "payload": {
+      "terms": {
+        "food": "一份照烧鸡腿饭",
+        "shop": "一食堂",
+        "place": "南苑3栋东侧",
+        "due": 1797568260000,
+        "points": 6,
+        "note": ""
+      }
+    },
+    "text": "就这么定啦！12:31 前在南苑3栋东侧见。已预留 6 积分。"
+  },
+  {
+    "version": "1.0",
+    "taskId": "TT-EEFB5E9E",
+    "seq": 11,
+    "at": "2026-12-18T03:54:30.348Z",
+    "from": 25,
+    "to": 24,
+    "type": "pickup",
+    "ownerConfirmed": true,
+    "payload": {},
+    "text": "一份照烧鸡腿饭已经取到啦，我现在出发。"
+  },
+  {
+    "version": "1.0",
+    "taskId": "TT-EEFB5E9E",
+    "seq": 12,
+    "at": "2026-12-18T03:54:42.514Z",
+    "from": 25,
+    "to": 24,
+    "type": "deliver",
+    "ownerConfirmed": true,
+    "payload": {},
+    "text": "我到南苑3栋东侧啦，拿到餐后记得确认哦。"
+  },
+  {
+    "version": "1.0",
+    "taskId": "TT-EEFB5E9E",
+    "seq": 13,
+    "at": "2026-12-18T03:55:04.354Z",
+    "from": 24,
+    "to": 25,
+    "type": "settle",
+    "ownerConfirmed": true,
+    "payload": {
+      "points": 6
+    },
+    "text": "收到啦，谢谢你！已转给你 6 积分。"
+  },
+  {
+    "version": "1.0",
+    "taskId": "TT-EEFB5E9E",
+    "seq": 14,
+    "at": "2026-12-18T03:55:26.369Z",
+    "from": 24,
+    "to": 25,
+    "type": "review",
+    "ownerConfirmed": true,
+    "payload": {
+      "stars": 5,
+      "text": "带了筷子，饭还是热的，谢谢！"
+    },
+    "text": "给出了 5 星评价 · 带了筷子，饭还是热的，谢谢！"
+  },
+  {
+    "version": "1.0",
+    "taskId": "TT-EEFB5E9E",
+    "seq": 15,
+    "at": "2026-12-18T03:55:33.358Z",
+    "from": 25,
+    "to": 24,
+    "type": "review",
+    "ownerConfirmed": true,
+    "payload": {
+      "stars": 5,
+      "text": "交接地点清楚，准时来取餐。"
+    },
+    "text": "给出了 5 星评价 · 交接地点清楚，准时来取餐。"
+  }
+]

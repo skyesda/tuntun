@@ -1,0 +1,166 @@
+.mapLinks {
+  display: flex;
+  gap: 6px;
+  border-top: 1px solid var(--line);
+}
+.mapLinks .more {
+  border-top: 0;
+  white-space: nowrap;
+}
+.mapLinks .more {
+  flex: 1;
+}
+.mapLinks .more:first-child {
+  flex: 1.35;
+}
+.routeOpen {
+  margin-top: 16px;
+}
+@media (min-width: 701px) {
+  dialog.wide:has(.mapSheet) {
+    max-width: min(92%, 790px);
+  }
+}
+.mapOptions,
+.mapFooter,
+.mapFooter span,
+.mapStops {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 9px;
+}
+.mapOptions select {
+  width: auto;
+  max-width: 68%;
+  height: 38px;
+  font-size: 14px;
+}
+.mapOptions span,
+.mapNote {
+  font-size: 13px;
+  color: #677995;
+}
+.mapStops {
+  padding: 16px 0;
+  gap: 0;
+}
+.mapStops > div {
+  width: 33.33%;
+  text-align: center;
+  position: relative;
+}
+.mapStops strong {
+  display: block;
+  margin-top: 4px;
+  font-size: 15px;
+}
+.mapStops svg {
+  position: absolute;
+  top: 14px;
+  right: -8px;
+  width: 16px;
+  color: #99aac1;
+}
+.mapFrame {
+  position: relative;
+  height: clamp(245px, 43dvh, 435px);
+  isolation: isolate;
+  border-radius: 15px;
+  overflow: hidden;
+  background: #ecf4fc;
+}
+.mapMount,
+.mapFrame svg.mapSketch {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.mapFrame svg.mapSketch {
+  background-color: #eff6fd;
+  background-image:
+    linear-gradient(#dbe9f8 1px, transparent 1px),
+    linear-gradient(90deg, #dbe9f8 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+.mapDot {
+  display: grid;
+  place-items: center;
+  min-width: 34px;
+  height: 34px;
+  padding: 0 5px;
+  border-radius: 20px;
+  border: 3px solid white;
+  color: white;
+  font: bold 14px/1 'Microsoft YaHei';
+  box-shadow: 0 3px 10px #10335d52;
+  white-space: nowrap;
+}
+.mapFit {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  background: white;
+  border-radius: 10px;
+  padding: 9px;
+  box-shadow: 0 2px 10px #16396430;
+  z-index: 200;
+}
+.mapFooter {
+  padding: 14px 0;
+  font-size: 14px;
+}
+.mapFooter span {
+  justify-content: flex-start;
+}
+.mapFooter button {
+  flex-shrink: 0;
+}
+.mapFooter svg {
+  flex-shrink: 0;
+  width: 18px;
+  color: var(--blue);
+}
+.mapEstimate {
+  border-radius: 10px;
+  padding: 11px;
+  background: var(--soft);
+  color: #155dcc;
+  text-align: center;
+  font-weight: 600;
+  font-size: 14px;
+}
+.mapNote {
+  margin-top: 10px;
+  line-height: 1.65;
+}
+@media (max-width: 520px) {
+  .mapStops strong,
+  .mapEstimate,
+  .mapFooter,
+  .mapFooter .link {
+    font-size: 13px;
+  }
+  .mapOptions span,
+  .mapNote {
+    font-size: 12px;
+  }
+  .mapFooter {
+    gap: 4px;
+  }
+  .mapFooter span {
+    gap: 4px;
+  }
+  .mapLinks .more {
+    font-size: 13px;
+  }
+}
+
+.pageHead .between .more {
+  width: auto;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 10px;
+  background: #e6f0ff;
+}

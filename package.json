@@ -1,0 +1,28 @@
+{
+  "name": "tuntun-campus",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "demo": "node scripts/tuntun.mjs demo",
+    "start": "node scripts/tuntun.mjs start",
+    "stop": "node scripts/tuntun.mjs stop",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "0.562.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.1.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.8"
+  }
+}

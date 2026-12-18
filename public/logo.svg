@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 50">
+<defs><linearGradient id="b" x1="0" y1="0" x2=".45" y2="1"><stop stop-color="#22c9ff"/><stop offset="1" stop-color="#1262fa"/></linearGradient></defs>
+<path fill="url(#b)" d="M2 26C1 12 12 4 23 5c13 0 19 11 18 23 4 0 7-2 9-6 3 7-1 15-9 16-9 14-37 8-39-12"/>
+<path fill="#fff" d="M6 28c4-6 10-6 15-4 6 3 8 9 16 9-4 13-26 13-31-5"/>
+<ellipse cx="13" cy="19" rx="2.3" ry="3.4" fill="#0c2869"/><ellipse cx="27" cy="19" rx="2.3" ry="3.4" fill="#0c2869"/>
+<path d="M16 26q3.7 5.5 8 0" fill="none" stroke="#104890" stroke-linecap="round" stroke-width="2.2"/>
+<path fill="#ffc13f" d="M45 0q.8 7 8 8-7 1-8 8-1-7-8-8 7-.7 8-8"/>
+</svg>
